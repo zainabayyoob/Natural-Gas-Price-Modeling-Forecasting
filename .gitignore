@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+env/
+# Keep your generated chart out of git if you only want code, 
+# or remove the line below if you want the chart on your GitHub!
+# gas_price_chart.png
